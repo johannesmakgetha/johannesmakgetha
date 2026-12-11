@@ -23,7 +23,7 @@ I'm constantly learning, exploring new technologies, and building projects to gr
       <td align="left" valign="middle">
         <p>🔭 I'm currently open to new job opportunities.</p>
         <p>🌱 I'm currently learning AI/ML and App Development.</p>
-        <p>👯 I'm looking to collaborate on AI/ML and Full-Stack Development projects.</p>
+        <p>👯 I'm looking to collaborate on AI/ML and Python projects.</p>
       </td>
 
   <td align="right" valign="middle">
