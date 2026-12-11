@@ -11,6 +11,23 @@ Hello there! 👋 I'm **Johannes Malefetsane Makgetha**, a Python Developer and 
 
 I'm constantly learning, exploring new technologies, and building projects to grow my skills in **Data Science, Machine Learning, and Artificial Intelligence**. 🚀
 
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td align="left" valign="middle">
+        <p>🔭 I'm currently open to new job opportunities.</p>
+        <p>🌱 I'm currently learning AI/ML and App Development.</p>
+        <p>👯 I'm looking to collaborate on AI/ML and Full-Stack Development projects.</p>
+      </td>
+
+  <td align="right" valign="middle">
+        <img src="./wfh_image.png" width="250" alt="Work from home"/>
+      </td>
+    </tr>
+  </table>
+</div>
+
+
 <!--
 **johannesmakgetha/johannesmakgetha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
