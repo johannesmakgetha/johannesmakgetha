@@ -27,6 +27,18 @@ I'm constantly learning, exploring new technologies, and building projects to gr
   </table>
 </div>
 
+<h3 align="left">Connect with me:</h3>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/johannes-malefetsane/" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="35" width="40" />
+  </a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:makgethamj@gmail.com">
+    <img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail" height="35" width="40" />
+  </a>
+</p>
+<br>
 
 <!--
 **johannesmakgetha/johannesmakgetha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
