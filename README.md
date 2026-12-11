@@ -3,6 +3,12 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Aspiring+Data+Scientist+Practitioner+;Python+Developer" alt="Typing SVG" /></a>
 </p>
 
+### 👨‍💻 Who Am I?
+
+Hello there! 👋 I'm **Johannes Malefetsane Makgetha**, a Python Developer and aspiring Data Scientist passionate about using technology to solve real-world problems. I have a strong foundation in **Python, SQL, and Machine Learning**, with hands-on experience in data analysis, visualization, and predictive modelling.
+
+I'm constantly learning, exploring new technologies, and building projects to grow my skills in **Data Science, Machine Learning, and Artificial Intelligence**. 🚀
+
 <!--
 **johannesmakgetha/johannesmakgetha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
