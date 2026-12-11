@@ -4,12 +4,18 @@
 </p>
 
 ***
-
-### 👨‍💻 Who Am I?
+<details open>
+<summary>
+  <b>👨‍💻 Who Am I?</b>
+</summary>
+<br>
 
 Hello there! 👋 I'm **Johannes Malefetsane Makgetha**, a Python Developer and aspiring Data Scientist passionate about using technology to solve real-world problems. I have a strong foundation in **Python, SQL, and Machine Learning**, with hands-on experience in data analysis, visualization, and predictive modelling.
 
 I'm constantly learning, exploring new technologies, and building projects to grow my skills in **Data Science, Machine Learning, and Artificial Intelligence**. 🚀
+</details>
+
+***
 
 <div align="center">
   <table width="100%">
@@ -113,14 +119,9 @@ I'm constantly learning, exploring new technologies, and building projects to gr
 
   <div align="center">
 
-  <p align="center">
-      <img src="https://ghstats.dev/api/langs?username=johannesmakgetha&layout=compact&theme=tokyonight" alt="Top Languages" />
-      <img src="https://streak-stats.demolab.com/?user=johannesmakgetha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-    </p>
-
-  <p align="center">
-      <img src="https://ghstats.dev/api/card?username=johannesmakgetha&theme=tokyonight" alt="GitHub Stats" />
-    </p>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=johannesmakgetha&layout=compact&theme=tokyonight" alt="Top Languages" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://streak-stats.demolab.com/?user=johannesmakgetha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
   </div>
 </details>
