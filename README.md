@@ -40,6 +40,94 @@ I'm constantly learning, exploring new technologies, and building projects to gr
 </p>
 <br>
 
+
+
+<details open>
+<summary>
+  <b>🛠️ Technology Stack</b>
+</summary>
+<br>
+
+<table width="100%">
+  <tr>
+    <td valign="top" width="50%">
+      <h3>💻 Programming Languages</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+      </p>
+
+  <br>
+
+  <h3>📱 Mobile App Development</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Flet-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+      </p>
+
+  <br>
+
+  <h3>⚙️ Backend & API Development</h3>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+      </p>
+    </td>
+
+  <td valign="top" width="50%">
+      <h3>🗄️ Databases</h3>
+      <p>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+      </p>
+
+  <br>
+
+  <h3>☁️ Cloud & Deployment</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
+      </p>
+
+  <br>
+
+  <h3>🔧 Version Control & Tools</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+
+<details open>
+  <summary>
+    <b>📊 GitHub Analytics</b>
+  </summary>
+  <br>
+
+  <div align="center">
+
+  <p align="center">
+      <img src="https://ghstats.dev/api/langs?username=johannesmakgetha&layout=compact&theme=tokyonight" alt="Top Languages" />
+      <img src="https://streak-stats.demolab.com/?user=johannesmakgetha&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    </p>
+
+  <p align="center">
+      <img src="https://ghstats.dev/api/card?username=johannesmakgetha&theme=tokyonight" alt="GitHub Stats" />
+    </p>
+
+  </div>
+</details>
+
+
+
+
 <!--
 **johannesmakgetha/johannesmakgetha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
